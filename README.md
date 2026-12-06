@@ -2,6 +2,10 @@
 
 [![tests](https://github.com/rahul21chavan/sas-lineage-extractor/actions/workflows/tests.yml/badge.svg)](https://github.com/rahul21chavan/sas-lineage-extractor/actions/workflows/tests.yml)
 
+![Lineage table and dependency graph for examples/etl.sas](docs/screenshot.png)
+
+<sub>Lineage table and dependency graph for examples/etl.sas.</sub>
+
 A Streamlit app that parses SAS programs and maps data lineage: which datasets and input files feed each output dataset.
 
 ## Features
