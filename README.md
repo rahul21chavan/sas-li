@@ -12,7 +12,7 @@ A Streamlit app that parses SAS programs and maps data lineage: which datasets a
 ## Run locally
 
 ```bash
-pip install streamlit pandas graphviz fpdf openpyxl
+pip install -r requirements.txt
 streamlit run sas_lineage_app_final.py
 ```
 
