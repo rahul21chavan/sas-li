@@ -1,5 +1,7 @@
 # SAS Deep Lineage Extractor
 
+[![tests](https://github.com/rahul21chavan/sas-lineage-extractor/actions/workflows/tests.yml/badge.svg)](https://github.com/rahul21chavan/sas-lineage-extractor/actions/workflows/tests.yml)
+
 A Streamlit app that parses SAS programs and maps data lineage: which datasets and input files feed each output dataset.
 
 ## Features
@@ -13,14 +15,27 @@ A Streamlit app that parses SAS programs and maps data lineage: which datasets a
 
 ```bash
 pip install -r requirements.txt
-streamlit run sas_lineage_app_final.py
+streamlit run app.py
 ```
 
-The Graphviz system package is also needed to render diagrams. `sas_lineage_app.py` is an earlier version.
+Try it with [`examples/etl.sas`](examples/etl.sas). The Graphviz system package is also needed to render diagrams.
+
+## Tests
+
+```bash
+pip install pytest
+pytest -q
+```
+
+## Layout
+
+- `lineage.py`: parsing and Excel/PDF/graph export (no Streamlit, easy to test and reuse)
+- `app.py`: Streamlit UI
+- `tests/`: unit tests
 
 ## Tech stack
 
-Python · Streamlit · Pandas · Graphviz · FPDF
+Python · Streamlit · Pandas · Graphviz · fpdf2
 
 ## License
 

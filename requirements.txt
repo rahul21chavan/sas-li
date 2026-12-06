@@ -1,5 +1,5 @@
 streamlit
 pandas
 graphviz
-fpdf
+fpdf2
 openpyxl
